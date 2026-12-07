@@ -1,6 +1,6 @@
 name: "Rental Manager"
 description: "Lock code manager for VBR rental properties"
-version: "0.6.20"
+version: "0.6.21"
 image: "ghcr.io/daminpark/rental-manager-addon"
 init: false
 slug: "rental_manager"
@@ -25,6 +25,7 @@ options:
   hosttools_auth_token: ""
   api_token: ""
   emergency_code_rotation: true
+  storage_on_request_from: ""
   zwave_ws_url: "ws://core-zwave-js:3000"
   google_sheets_credentials: ""
   google_sheets_spreadsheet_id: ""
@@ -36,6 +37,7 @@ schema:
   hosttools_auth_token: str
   api_token: str
   emergency_code_rotation: bool
+  storage_on_request_from: "str?"
   zwave_ws_url: str
   google_sheets_credentials: str
   google_sheets_spreadsheet_id: str
