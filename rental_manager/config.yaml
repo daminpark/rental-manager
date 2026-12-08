@@ -1,6 +1,6 @@
 name: "Rental Manager"
 description: "Lock code manager for VBR rental properties"
-version: "0.6.21"
+version: "0.6.22"
 image: "ghcr.io/daminpark/rental-manager-addon"
 init: false
 slug: "rental_manager"
